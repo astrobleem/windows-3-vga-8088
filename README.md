@@ -109,4 +109,8 @@ Intentional GDI test pattern: color bars and overlapping XOR rectangles exercise
 
 Inspired by Tony814's VGAon8088 work.
 
+## Live display preview
 
+The 640×480 and 320×200 VGA builds are selected by changing drivers while Windows is closed. Do not use the live-switch controls from the other Windows XT adapter previews with these builds.
+
+See the [Windows XT live switching and panning guide](https://github.com/astrobleem/oemdisplay-tandy/blob/main/docs/LIVE-DISPLAY.MD).
